@@ -1,0 +1,10 @@
+const [color, setColor] = useState("");
+const [hexValue, setHexValue] = useState("");
+const [isDarkText, setIsDarkText] = useState(true);
+
+<ColorBox 
+  color={color} 
+  hexValue={hexValue} 
+  isDarkText={isDarkText} 
+/>
+<ColorInput color={color} setColor={setColor} setHexValue={setHexValue} isDarkText={isDarkText} setIsDarkText={setIsDarkText} />
